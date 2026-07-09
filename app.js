@@ -1,0 +1,1 @@
+document.getElementById('next').onclick=function(){document.getElementById('card').innerHTML='<h2>Apa urusan hari ini?</h2><p><input type=radio> Dewan As-Sabiqun</p><p><input type=radio> Ahli PAS</p><button>TERUSKAN</button>';};
